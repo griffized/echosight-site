@@ -60,11 +60,56 @@
 <header>
   <p class="wordmark"><a href="index.html">EchoSight</a></p>
   <h1>Changelog</h1>
-  <p class="lead">Every beta release and hotfix, newest first: what changed, why it changed, and what to test. Most entries exist because a tester spoke up.</p>
+  <p class="lead">Every release and hotfix, newest first: what changed, why it changed, and what to test. Most entries exist because a tester spoke up.</p>
   <p class="back"><a href="index.html">&larr; Back to the main page</a></p>
 </header>
 
 <main id="main">
+
+<article>
+  <p class="meta">November 12, 2026 <span class="tag">Release candidate</span></p>
+  <h2>EchoSight 3.0 Release Candidate: the last build before release</h2>
+  <p><strong>Why:</strong> testers told me three things. Captions have to survive real life: leaving the app, locking the phone, a long quiet stretch. EchoSight should be something you open every day, not only for meetings. And the session screens had too many buttons that didn't say what they did. This build takes on all three, and it is the build I plan to release.</p>
+  <p><strong>A new look and a new Home:</strong></p>
+  <ul>
+    <li><strong>The EchoRail:</strong> a glowing bar of controls along the screen, with glass on iOS 26. On a wide screen it becomes a labeled sidebar</li>
+    <li><strong>Your Day:</strong> Home now opens to your calendar (if you turn it on), what's up next, and the modes one tap away. Add events from Home, including all-day events. The calendar stays on your phone</li>
+    <li><strong>A slimmer typeface:</strong> Atkinson Hyperlegible Next, still made for low-vision legibility</li>
+    <li><strong>Foldable phones:</strong> layouts for closed, open and half folded, a stacked Echo Mode on a desk, table mode for Conversation lying flat, and a two-column History</li>
+  </ul>
+  <p><strong>Captions that follow you:</strong></p>
+  <ul>
+    <li><strong>Captions keep running when you leave the app,</strong> lock the phone or switch apps. Only End stops them</li>
+    <li><strong>Floating captions:</strong> leaving the app pops the newest three lines into a small window over whatever you open. There's a pop-out button in the header too</li>
+    <li><strong>Side by side:</strong> captions keep running with another app open beside EchoSight, and Echo Mode no longer turns down the other app's sound. An interruption that doesn't resume on its own shows "Captions paused, tap to resume"</li>
+    <li><strong>Lock screen and Dynamic Island:</strong> live captions with an End button</li>
+    <li><strong>Apple Watch:</strong> name alerts reach your wrist when the phone is locked, and live captions appear in the Smart Stack</li>
+  </ul>
+  <p><strong>Echo Mode:</strong></p>
+  <ul>
+    <li><strong>Meeting Mode is now Echo Mode,</strong> with Mark, Note, Recap and End on the rail and a session timeline</li>
+    <li><strong>Mark:</strong> one tap bookmarks the sentence being said</li>
+    <li><strong>End meeting replaces Wrap up:</strong> name the meeting, choose a folder, or keep listening</li>
+    <li><strong>Recap:</strong> a summary so far, made on your phone, without stopping the captions</li>
+    <li><strong>Silence is not a failure:</strong> quiet rooms, long pauses, a sigh, and scenes that are signed only no longer push EchoSight to its backup engine or raise a "stalled" alarm. EchoSight now listens for an actual voice (using Apple's built-in sound classifier, on the phone), so footsteps, stomps, music and applause don't count as talking. A real engine failure still switches to the backup engine and says so</li>
+    <li><strong>A slow first start</strong> gets two quiet restarts before the backup engine is used</li>
+  </ul>
+  <p><strong>Conversation and the Echo Board:</strong></p>
+  <ul>
+    <li><strong>Show and Say it:</strong> two buttons replace the send button and its mode chip</li>
+    <li><strong>New: the Echo Board.</strong> Type it, show it big, no microphone. The whole message always fits and never scrolls; drop the keyboard for full screen; flip it to face them; shake to clear with Undo; a real cursor you can move, including by sliding on the space bar. Previous notes keeps what you've shown, and a star moves a note to Ready</li>
+    <li><strong>Widgets:</strong> a new actions widget, an Echo Board widget, and an Echo Board button for Control Center</li>
+  </ul>
+  <p><strong>After the session:</strong></p>
+  <ul>
+    <li><strong>Titles and summaries on the phone:</strong> every saved session gets a short title and a one-line summary, and you can rename it. The summary leaves out numbers, names and who said what, because a one-line summary gets read as the record</li>
+    <li><strong>Folders:</strong> group meetings, with a folder summary and Create across a whole folder</li>
+    <li><strong>Create replaces lenses:</strong> one question, a list of choices, one button that says what it will do. Study guide, Practice quiz, Key terms, Simple explanation, Full summary, To-do list, Decisions, and My notes, expanded when you've added notes. Create runs in the cloud; results you made on the phone before are kept</li>
+    <li><strong>Honest labels:</strong> every screen now says where a result was made, and never says "on this iPhone" above something made in the cloud</li>
+  </ul>
+  <p class="note">The app still installs on iOS 17.6. Widgets and lock screen captions need iOS 18; session summaries, Recap and reply ideas need Apple Intelligence (iPhone 15 Pro and newer on iOS 26).</p>
+  <p><strong>Please test:</strong> the scenarios on the main page, especially "Leave the app" and "The quiet stretch." If EchoSight ever says it's using the backup engine while nobody is talking, that's the report I most want, with a screenshot and roughly what was happening in the room.</p>
+</article>
 
 <article>
   <p class="meta">September 14, 2026 <span class="tag">Major update</span></p>

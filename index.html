@@ -115,7 +115,7 @@
 <header>
   <p class="wordmark">EchoSight</p>
   <h1>See the conversation. Join the conversation. Keep the conversation.</h1>
-  <p class="lead">EchoSight is a Deaf-first communication assistant for iPhone. Live captions, two-way face-to-face conversation, and saved transcripts, all processed on your phone. No account needed. Nothing leaves your device unless you choose a Cloud lens for one session, and the app tells you exactly what is sent.</p>
+  <p class="lead">EchoSight is a Deaf-first communication assistant for iPhone. Live captions that keep running wherever you go on your phone, two-way face-to-face conversation, a big-text board for quick exchanges, and saved transcripts, all processed on your phone. No account needed. Nothing leaves your device unless you choose Create for a session, and the app tells you exactly what is sent.</p>
   <nav aria-label="Sections">
     <ul>
       <li><a href="#about">Why I built this</a></li>
@@ -137,34 +137,50 @@
   <h2 id="about-h">Why I built this</h2>
   <p>Hi, I'm Frank. I'm Deaf. Like a lot of us, my phone is full of apps that each do one piece of a conversation: one app captions, another one speaks for me, a third one keeps notes. Switching between them in the middle of a real conversation, whether at a counter, in a meeting, or at a doctor's office, means missing the conversation itself.</p>
   <p>EchoSight puts the whole conversation on one screen: what they're saying, what I want to say back, and a saved record I can return to later. It works with no internet connection, and everything stays on the phone.</p>
-  <p>It's in active beta testing now, shaped directly by feedback from Deaf and hard-of-hearing testers. If that's you, or someone you talk with, I'd love your help making it better.</p>
+  <p>The final test build before release, EchoSight 3.0 Release Candidate, is out now, shaped directly by feedback from Deaf and hard-of-hearing testers. If that's you, or someone you talk with, I'd love your help with this last round.</p>
 </section>
 
 <section id="modes" aria-labelledby="modes-h">
   <h2 id="modes-h">What it does today</h2>
 
   <div class="card">
-    <h3>Meeting Mode: meetings, classes, appointments</h3>
-    <p class="note">(Being renamed "Echo Mode" in an upcoming update.)</p>
+    <h3>Your Day: where EchoSight opens</h3>
     <ul class="features">
-      <li>Live captions of everything said, saved as a full-session transcript you can scroll back through and export</li>
-      <li>Survives interruptions: phone calls, Siri, switching earbuds. Captions come back on their own, and if anything stalls you see a banner, never silence</li>
-      <li>Name alerts: your phone vibrates when your name is spoken</li>
-      <li>Audio status at a glance: Bluetooth mic connected, background noise high, poor audio, plus placement tips for best results</li>
-      <li>AI wrap-up on supported iPhones: summary, action items, and decisions, generated on your device, and flagged when the audio was too poor to trust</li>
-      <li>Lenses: turn any saved session into a study guide, quiz, vocabulary list, action items, decisions, or a "what did I miss?" catch-up. Every item links back to the transcript lines it came from</li>
+      <li>Your calendar on Home, if you turn it on: today's events, what's up next with a countdown, and saved meetings matched to the events they came from. It reads the calendars already on your iPhone and stays on the phone</li>
+      <li>Add an event right from Home, including all-day events</li>
+      <li>Echo Mode, Conversation and the Echo Board are one tap away on the EchoRail, the glowing bar of controls that runs along the screen</li>
     </ul>
   </div>
 
   <div class="card">
-    <h3>Conversation Mode: face to face</h3>
+    <h3>Echo Mode: meetings, classes, appointments, performances</h3>
+    <ul class="features">
+      <li>Live captions of everything said, saved as a full-session transcript you can scroll back through and export</li>
+      <li>Captions keep running when you leave the app: they pop out into a small floating window over whatever you open next, and show on the lock screen with an End button. Only you decide when captioning stops</li>
+      <li>The rail gives you Mark (one-tap bookmark), Note, Recap (a summary so far, made on the phone) and End, beside a timeline of the session</li>
+      <li>End meeting lets you name it and file it in a folder before you leave</li>
+      <li>Name alerts: your phone vibrates when your name is spoken, and if the phone is locked or you're in another app, the alert taps your Apple Watch too</li>
+      <li>Survives interruptions and silence: phone calls, Siri, switching earbuds, long quiet stretches and scenes that are signed only. Captions come back on their own</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Conversation: face to face</h3>
     <ul class="features">
       <li>Their words captioned on top, your side in big text below. One screen, two directions</li>
+      <li>Two clear buttons: <strong>Show</strong> displays your message silently, <strong>Say it</strong> speaks it out loud in a natural voice. What you tap is what happens</li>
       <li>Face them: one tap flips your side so the person across the table reads it without you turning the phone around</li>
-      <li>Type or tap a quick phrase; EchoSight can speak it out loud in a natural voice, at the speed you choose</li>
-      <li>Smart reply suggestions when someone asks you a question, including the actual choices when it's a "this or that?" question</li>
-      <li>Quick-phrase packs for restaurants, medical visits, work, travel, and emergencies, plus phrases it learns you use often</li>
-      <li>Volume stays in your control: EchoSight never changes your volume by itself</li>
+      <li>Smart reply ideas when someone asks you a question, made on your phone</li>
+      <li>Quick-phrase packs for restaurants, medical visits, work, travel and emergencies, plus phrases it learns you use often</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Echo Board: type it, show it big</h3>
+    <ul class="features">
+      <li>No microphone, no speaking: type and hold up the phone. Built for the coffee counter, the pizza order, a noisy room</li>
+      <li>The whole message always fits: the text shrinks as you type and never scrolls. Drop the keyboard for a full-screen board, and flip it to face the other person</li>
+      <li>Ready and Previous notes: everything you've shown is kept in Previous notes; star one to keep it in Ready for next time</li>
     </ul>
   </div>
 
@@ -173,55 +189,81 @@
 
 <section id="features" aria-labelledby="features-h">
   <h2 id="features-h">Feature tour: everything, including the easy-to-miss</h2>
-  <p>The in-app tutorial is short on purpose, which means some of the best features are ones you'd only find by poking around. This is the complete list of what's in your hands today. If something here surprises you, that's exactly the feedback I want.</p>
+  <p>The in-app tour is short on purpose, which means some of the best features are ones you'd only find by poking around. This is the complete list of what's in your hands in the Release Candidate. If something here surprises you, that's exactly the feedback I want.</p>
 
   <div class="card">
-    <h3>In Conversation Mode</h3>
+    <h3>Captions that follow you</h3>
     <ul class="features">
-      <li><strong>Big text, both directions:</strong> their words captioned live on top, your side displayed large below. One screen, no app switching</li>
-      <li><strong>Face them:</strong> the flip button turns your side of the screen to face the person across the table, so they read while you keep the phone. Tap your text to flip it back and keep typing</li>
-      <li><strong>Speak or show:</strong> every message can display silently or be spoken aloud in a natural voice. A chip under the Send button always shows which will happen; tap it to switch</li>
-      <li><strong>See the speech as it happens:</strong> when EchoSight speaks for you, a word-by-word highlight shows exactly where the voice is in your sentence, so you know when it's done</li>
-      <li><strong>Reply ideas:</strong> when someone asks you a question, tap the sparkles for suggested replies, generated on your phone</li>
-      <li><strong>The wand:</strong> optional writing help that rewords your draft into natural conversational English for a hearing listener: your meaning, your tone, smoother delivery. On your phone, off by default</li>
-      <li><strong>Quick phrases and scenario packs:</strong> saved one-tap messages, with ready-made packs for restaurants, medical visits, errands, work, travel, and emergencies. Send the same message three times and EchoSight offers to save it</li>
-      <li><strong>Long-press any bubble</strong> to speak it again (they didn't hear it) or copy it</li>
-      <li><strong>Tools for the hearing person</strong> under the person icon: an on-screen explanation of the app, a "please pause while I read" banner, and "Let them type": hand the phone over and their typed words join their side of the transcript</li>
-      <li><strong>Volume and mic status, honestly shown:</strong> a banner with a real slider if your volume is too low to be heard, and a clear "mic paused while speaking" vs "still listening" state. EchoSight never changes your volume by itself</li>
+      <li><strong>Leave the app freely:</strong> going Home, switching apps or locking the phone never stops captioning. Only End does</li>
+      <li><strong>Floating captions:</strong> when you leave the app, the newest three lines pop out into a small window you can move anywhere, over email, a browser, a video. Tap the pop-out button in the header to open it yourself</li>
+      <li><strong>Side by side:</strong> on a phone that runs two apps at once, put EchoSight on one side and anything on the other. Echo Mode no longer turns down the other app's sound</li>
+      <li><strong>Lock screen and Dynamic Island:</strong> the newest words show on the lock screen while you listen, with a red End button. iOS decides how often the lock screen refreshes, so words may arrive in bursts rather than one by one</li>
+      <li><strong>On your Apple Watch:</strong> name alerts reach your wrist when the phone is locked, and the live captions appear in the Watch's Smart Stack (watchOS 11 or later)</li>
     </ul>
   </div>
 
   <div class="card">
-    <h3>In Meeting Mode</h3>
+    <h3>In Echo Mode</h3>
     <ul class="features">
-      <li><strong>Captions that go the distance:</strong> continuous on-device transcription, validated on a three-hour unbroken session: over 32,000 words, one transcript</li>
+      <li><strong>Captions that go the distance:</strong> continuous on-device transcription, tested for hours unbroken, one transcript</li>
+      <li><strong>Silence is not a failure:</strong> a quiet room, a long pause, a sigh, or a scene that is signed only no longer pushes EchoSight to its backup engine or raises a "stalled" alarm. EchoSight now listens for an actual voice, not just loud sound, so footsteps, stomps, music and applause don't count as talking</li>
       <li><strong>Caption speed, your choice:</strong> Fast shows words the instant they're recognized and cleans them up in place; Steady waits until text is settled so it never changes under your eyes</li>
-      <li><strong>Gray means live, white means done:</strong> words appear in gray the instant they're recognized and may adjust slightly; when a sentence turns white, it's final. That gray→white flip is by design, so you always know which words are still settling</li>
-      <li><strong>"Hearing you" indicator:</strong> a live mic-level animation, so a quiet room never looks like a dead app</li>
-      <li><strong>Scroll back freely:</strong> reading history never stops the captions; a jump-to-live button brings you back</li>
-      <li><strong>Name alerts:</strong> a strong vibration when your name is spoken, including the ways people mispronounce it (you teach it the variants)</li>
-      <li><strong>AI wrap-up:</strong> summary, key points, action items, and decisions at session end, or generate one later from History. Made on your phone, never uploaded</li>
-      <li><strong>Wrap-ups that admit their limits:</strong> if the audio was poor for much of the session, the wrap-up says so at the top and shows action items and decisions as said rather than reworded. Numbers are kept only when they appear in the transcript, in the sentence they came from. Lines the phone couldn't hear well are marked [unclear]</li>
-      <li><strong>Notes at the moment:</strong> tap <em>Add a note at this moment</em> while a meeting runs, type your thought, and it lands in the transcript exactly where you tapped, in orange, even if people kept talking while you typed. Afterward, touch and hold any line in a saved session to add a note after it. Notes feed every lens, and <em>My notes, expanded</em> turns each one into what was said around it</li>
-      <li><strong>Lenses:</strong> open any saved session in History and ask for a study guide, quiz, vocabulary list, action items, decisions, key points, or "what did I miss?" Fourteen lenses. Tick several, or a pack (Class pack, Meeting pack), and run them once; each result is saved with the session. Every item shows the lines it came from as <em>Lines 212 to 231, tap to verify</em>, and the transcript scrolls there</li>
-      <li><strong>Quiz me, properly:</strong> eight questions in four types (multiple choice, multiple answer, true or false, short answer) with the answers hidden until you check them. Tap an option to commit before you look</li>
-      <li><strong>On this phone or Cloud:</strong> every lens can run on the phone (free, private, works offline) or, if you turn Cloud lenses on in Settings, in the cloud for a deeper answer. Each result carries a badge saying where it ran. Nothing is sent until you choose Cloud for that session and confirm</li>
-      <li><strong>What did I miss?</strong> the clock button in the live meeting header gives a quick catch-up of the last stretch without stopping the captions</li>
+      <li><strong>Gray means live, white means done:</strong> words appear in gray and may adjust slightly; when a sentence turns white, it's final</li>
+      <li><strong>The rail:</strong> Mark saves a bookmark on the sentence being said, Note adds your own words to the transcript at that moment, Recap gives you a summary so far without stopping the captions, End wraps up</li>
+      <li><strong>Session timeline:</strong> a strip that shows where speech, your marks and your notes fall across the session</li>
+      <li><strong>End meeting:</strong> name it, choose a folder, or keep listening if you tapped too soon</li>
+      <li><strong>Name alerts:</strong> a strong vibration and a banner when your name is spoken, including the ways people mispronounce it (you teach it the variants)</li>
       <li><strong>Audio status chips:</strong> Bluetooth mic connected, too much noise, speaker may be too far, plus a Best Results guide for placement</li>
-      <li><strong>Self-healing captions:</strong> phone call mid-session? Captions resume on their own. If recognition ever stalls, it restarts itself and tells you. It never fails silently</li>
+      <li><strong>Self-healing captions:</strong> phone call mid-session? Captions resume on their own. If the main speech engine ever truly fails, EchoSight switches to its backup engine, keeps your transcript, and tells you plainly</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>In Conversation</h3>
+    <ul class="features">
+      <li><strong>Show and Say it:</strong> two buttons, no mode to remember. Show puts your words on screen; Say it speaks them</li>
+      <li><strong>Face them:</strong> the flip button turns your side of the screen toward the person across the table. Tap your text to flip it back</li>
+      <li><strong>See the speech as it happens:</strong> when EchoSight speaks for you, a word-by-word highlight shows where the voice is in your sentence</li>
+      <li><strong>Reply ideas:</strong> when someone asks you a question, suggested replies appear, made on your phone</li>
+      <li><strong>Quick phrases and packs:</strong> one-tap messages, with ready-made packs. Send the same message three times and EchoSight offers to save it</li>
+      <li><strong>Tools for the hearing person</strong> under the person icon: an on-screen explanation of the app, a "please pause while I read" banner, and "Let them type"</li>
+      <li><strong>Volume stays yours:</strong> EchoSight never changes your volume by itself</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Echo Board</h3>
+    <ul class="features">
+      <li><strong>Always fits:</strong> the message is drawn at the biggest size that fits the whole thing, so nothing ever scrolls off</li>
+      <li><strong>A real cursor:</strong> tap to move it, or touch and hold the space bar to slide it like a trackpad</li>
+      <li><strong>Full screen:</strong> drop the keyboard and the board fills the screen with only Close, Flip, Clear and Edit</li>
+      <li><strong>Shake to clear,</strong> with Undo (you can turn shaking off in Settings)</li>
+      <li><strong>Ready and Previous notes:</strong> star a previous note to keep it ready</li>
+      <li><strong>Fast ways in:</strong> an Echo Board widget and a Control Center button open it straight away</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>After the session</h3>
+    <ul class="features">
+      <li><strong>A list you can scan:</strong> every saved session gets a short title and a one-line summary written on your phone. Rename any session</li>
+      <li><strong>Folders:</strong> group meetings by class, project or topic. A folder gets its own summary once two meetings in it have one</li>
+      <li><strong>Create:</strong> turn a session, or a whole folder, into a study guide, practice quiz, key terms, a simple explanation, a full summary, a to-do list, or decisions. Pick several and make them at once. Every item shows the transcript lines it came from. Create runs in the cloud and is on for every tester; you can turn it off in Settings</li>
+      <li><strong>Notes, expanded:</strong> your notes become what was said around each one</li>
+      <li><strong>Share as PDF:</strong> the summary, everything you created, your notes and the numbered transcript with time stamps</li>
+      <li><strong>Medical reminder:</strong> when a session sounds like a medical appointment, a banner reminds you that captions and summaries are not authoritative and never replace direct communication, including an ASL interpreter</li>
     </ul>
   </div>
 
   <div class="card">
     <h3>Everywhere</h3>
     <ul class="features">
-      <li><strong>On your phone by default:</strong> captions, conversation, wrap-ups and lenses all work in airplane mode. Cloud lenses are optional and off until you turn them on</li>
-      <li><strong>Personal Word Bank:</strong> teach it the names, jargon, and terms that matter to you, and captions learn to get them right</li>
-      <li><strong>Fast ways in:</strong> home and lock screen widgets, Action Button, Siri, and Spotlight all launch straight into either mode</li>
-      <li><strong>Made to be read:</strong> a new typeface designed for low-vision legibility, light and dark looks that follow your phone (or pick one under Appearance), full Dynamic Type support, VoiceOver labels throughout, and every animation respects Reduce Motion</li>
-      <li><strong>One color language:</strong> orange is you (your replies, your notes, your name being mentioned), blue is incoming speech, teal means EchoSight is listening, ready, or showing you evidence, and red is kept for real problems</li>
-      <li><strong>A PDF worth keeping:</strong> share any saved session as a clean EchoSight document: the wrap-up, every saved lens with its line references, your notes, and the numbered transcript with time stamps. Plain text is still there too</li>
-      <li><strong>Your transcripts, your call:</strong> sessions save to History, browsable and exportable, and you decide what to keep</li>
+      <li><strong>A new look:</strong> the EchoRail, glass and glow on iOS 26, and Atkinson Hyperlegible Next, a typeface made for low-vision legibility. Light and dark follow your phone, or pick one under Appearance</li>
+      <li><strong>One color language:</strong> orange is you, blue is incoming speech and today, teal means listening or ready, amber means make something, and red is kept for real problems</li>
+      <li><strong>Foldable phones:</strong> layouts for closed, open and half folded, including a stacked Echo Mode when the phone stands on a desk and a table mode for Conversation lying flat</li>
+      <li><strong>Personal Word Bank:</strong> teach it the names, jargon and terms that matter to you</li>
+      <li><strong>Fast ways in:</strong> home and lock screen widgets, the Action Button, Siri and Spotlight</li>
+      <li><strong>Made to be read:</strong> Dynamic Type, VoiceOver labels throughout, and every animation respects Reduce Motion</li>
     </ul>
   </div>
 </section>
@@ -239,101 +281,72 @@
       <li><strong>An email from Apple arrives.</strong> The sender is "App Store Connect." That's the real invitation, not spam (though it sometimes lands in the spam or promotions folder, so check there).</li>
       <li><strong>Install TestFlight.</strong> The invite asks you to download an app called TestFlight. That's Apple's own app for testing apps before they reach the App Store; every beta on iPhone goes through it.</li>
       <li><strong>Accept the invite in TestFlight</strong> and EchoSight installs. From then on, updates arrive through TestFlight automatically, each with notes on what changed.</li>
-      <li><strong>First launch:</strong> allow microphone access, since captions can't happen without it. If your iPhone supports Apple Intelligence, turn it on (iPhone Settings → Apple Intelligence &amp; Siri): captions work without it, but the AI wrap-ups, lenses, and reply suggestions need it.</li>
+      <li><strong>First launch:</strong> allow microphone access, since captions can't happen without it. Allow notifications too, so name alerts reach you (and your Apple Watch) when the phone is locked. If your iPhone supports Apple Intelligence, turn it on (iPhone Settings → Apple Intelligence &amp; Siri): captions work without it, but session summaries, Recap and reply ideas need it.</li>
       <li><strong>Two minutes well spent:</strong> add your name and words you hear a lot (coworkers, jargon, medications) in EchoSight Settings → Word Bank. It genuinely improves accuracy.</li>
     </ol>
-    <p><strong>Your personal iPhone is the right phone.</strong> EchoSight runs on the device and works offline, and nothing you caption leaves it unless you choose a Cloud lens for a session. No work-phone approvals needed; use it anywhere, including at work.</p>
+    <p><strong>Your personal iPhone is the right phone.</strong> EchoSight runs on the device and works offline, and nothing you caption leaves it unless you choose Create for a session. No work-phone approvals needed; use it anywhere, including at work.</p>
     <p><strong>Sending feedback is two taps:</strong> take a screenshot in the app, tap the screenshot, then choose <em>Share Beta Feedback</em>. It comes straight to me with the context attached. Bigger thoughts belong in the <a href="#wishlist">wish list</a>, and plain email or a text always works.</p>
   </div>
 </section>
 
 <section id="howtotest" aria-labelledby="howtotest-h">
   <h2 id="howtotest-h">How to test: real scenarios</h2>
-  <p>Pick the scenarios that match your life. You don't need to do all of them. One honest report from one real situation is worth more than an hour of artificial testing.</p>
+  <p>This is the last round before release, so real life matters more than ever. Pick the scenarios that match your life. One honest report from one real situation is worth more than an hour of artificial testing.</p>
 
   <div class="card">
-    <h3>The lecture or long meeting</h3>
-    <p>Start Meeting Mode for a class, staff meeting, church service, or even a long YouTube lecture. Let it run 30 minutes or more. Scroll back while it's still captioning, then jump back to live. When it ends, check the saved session and try the AI wrap-up.</p>
-    <p class="note">Tell me: did captions keep up the whole time? Did anything stall? How was your battery afterward?</p>
+    <h3>Leave the app</h3>
+    <p>Start Echo Mode, then go Home and open another app: email, a browser, a video. The captions should pop out into a floating window. Move it around. Then lock the phone and check the lock screen. Press End there when you're done.</p>
+    <p class="note">Tell me: did captions keep going the whole time? Did the floating window ever cover something you needed? Did End on the lock screen end the session and save it?</p>
   </div>
 
   <div class="card">
-    <h3>The study guide test</h3>
-    <p>Record a class, a training session, or a long lecture video in Meeting Mode. Afterward, open it in History and tap Lenses. Tap <em>Class pack</em> and run it once. Open the study guide and tap <em>Lines</em> on a few items to watch where the transcript jumps. Then open Quiz me and answer a few before checking.</p>
-    <p class="note">Tell me: did the evidence land on the right lines? Could you tell whether each lens ran on the phone or in the cloud? Did the study guide cover what you'd have written down yourself? Were the quiz answers really hidden until you checked, and were the questions fair to the lecture?</p>
+    <h3>The lecture, meeting or performance</h3>
+    <p>Run Echo Mode for 30 minutes or more. Tap Mark when something matters, add a Note, try Recap. When it ends, name it and put it in a folder.</p>
+    <p class="note">Tell me: did captions keep up? Did anything stall or switch to the backup engine? How was your battery afterward?</p>
   </div>
 
   <div class="card">
-    <h3>The note test</h3>
-    <p>During a meeting, tap <em>Add a note at this moment</em> when something matters, type a few words while people keep talking, and save. Afterward, run <em>My notes, expanded</em> on that session.</p>
-    <p class="note">Tell me: did the note land where you expected in the transcript, before or after the words that were said while you typed? Did captions keep going while you wrote? Did the expanded note say what was actually being discussed at that moment?</p>
+    <h3>The quiet stretch</h3>
+    <p>Leave Echo Mode running through long pauses: a break in a class, a signed conversation, a Deaf event, a scene with no spoken words. This is the case the Release Candidate fixed, and the one I most want confirmed.</p>
+    <p class="note">Tell me: did EchoSight ever say it was using the backup engine, or that captions had stalled, while nobody was talking? When people spoke again, did captions come right back?</p>
   </div>
 
   <div class="card">
-    <h3>The cloud test</h3>
-    <p>In Settings, turn on Cloud lenses and read <em>How cloud lenses work</em>. Then run one lens in the cloud on a long session and the same lens on the phone, and compare.</p>
-    <p class="note">Tell me: was it clear what would be sent before you agreed? Did the wait feel acceptable for the length of the session? Was the cloud answer worth it compared with the phone's? Did you notice the badge saying where each result came from?</p>
-  </div>
-
-  <div class="card">
-    <h3>The light and dark test</h3>
-    <p>Settings offers Appearance: System, Light, or Dark. Use Light in daylight and Dark in a dim room, in both modes, for at least one real session each.</p>
-    <p class="note">Tell me: which one did you leave it on? Could you tell when EchoSight was listening? Could you tell why a line was highlighted? Was anything harder to read than before?</p>
-  </div>
-
-  <div class="card">
-    <h3>The PDF test</h3>
-    <p>Open a saved session, tap Share, choose <em>Share as PDF</em>, and open it in Files or send it to yourself.</p>
-    <p class="note">Tell me: could you find the wrap-up, the lenses, your notes, and the transcript without hunting? Do the line references in the lenses match the numbered lines below? Would you hand this to a classmate or a colleague as is?</p>
-  </div>
-
-  <div class="card">
-    <h3>The face-them test</h3>
-    <p>In Conversation Mode, type a message and tap the flip button instead of Send. Hold the phone so the other person can read your side while you keep it in your hands. Then tap your text to flip it back and reply again.</p>
-    <p class="note">Tell me: could they read it comfortably? Was flipping back obvious? Did you prefer this to handing the phone over?</p>
-  </div>
-
-  <div class="card">
-    <h3>The counter conversation</h3>
-    <p>Use Conversation Mode somewhere real: ordering food, asking a store employee for help, a pharmacy pickup. Try the reply suggestions when they ask you a question, and try speak-aloud so the phone talks for you.</p>
-    <p class="note">Tell me: were suggestions fast enough to actually use? Did they fit the question? Did the other person understand the spoken voice?</p>
-  </div>
-
-  <div class="card">
-    <h3>The interruption test</h3>
-    <p>While captioning, have someone call you. Take the call, hang up, and watch whether captions come back on their own. Also try: switching to AirPods mid-session, letting the phone lock, and force-quitting the app mid-meeting (then check saved sessions; your transcript should be complete).</p>
+    <h3>The counter test</h3>
+    <p>At a coffee shop or a pharmacy, open the Echo Board, type your order and hold it up. Drop the keyboard for the full-screen board. Try Conversation too: Show for your words on screen, Say it to speak them.</p>
+    <p class="note">Tell me: could they read it from where they stood? Was it obvious which button speaks?</p>
   </div>
 
   <div class="card">
     <h3>The name test</h3>
-    <p>In Settings, enter your name plus any ways people mispronounce it or ways captions misspell it (the "also known as" field). Then have someone say your name across the room while Meeting Mode runs. Your phone should vibrate.</p>
+    <p>In Settings, enter your name and the ways people mispronounce it. Start Echo Mode, lock the phone, and have someone say your name across the room.</p>
+    <p class="note">Tell me: did the phone buzz? If you wear an Apple Watch, did your wrist get the tap?</p>
   </div>
 
   <div class="card">
-    <h3>The vocabulary test</h3>
-    <p>Settings has a Personal Word Bank. Add names and words captions keep getting wrong: your coworkers, your medications, your school's buildings, community terms. Then have someone use those words in conversation and see if captions improve.</p>
+    <h3>The study test</h3>
+    <p>Record a class or training, open it from Folders, and tap Create. Pick a study guide and a practice quiz. Then try Create on a whole folder of classes.</p>
+    <p class="note">Tell me: did the study guide cover what you'd have written down yourself? Did the line references land on the right lines? Were the quiz questions fair?</p>
   </div>
 
   <div class="card">
-    <h3>Quick-launch tricks (try them all)</h3>
-    <ul class="features">
-      <li><strong>Widgets:</strong> touch and hold your home screen, tap the plus button, search "EchoSight." There are widgets for the home screen and the lock screen that launch straight into either mode</li>
-      <li><strong>Action Button</strong> (iPhone 15 Pro and newer): Settings app, Action Button, choose Shortcut, pick "Start a Conversation" or "Start a Meeting." One press starts captioning from your pocket</li>
-      <li><strong>Siri and Spotlight:</strong> "Start a conversation in EchoSight" or "Start a meeting in EchoSight" works from Siri, and both appear when you search in Spotlight</li>
-      <li><strong>Quick phrases:</strong> in Conversation Mode, open the phrases panel. Install a scenario pack (Restaurant, Doctor and Pharmacy, Travel, Emergency and more). Send the same message three times and EchoSight offers to save it as a phrase</li>
-      <li><strong>The hearing-person sheet:</strong> the person icon at the top of Conversation Mode gathers everything meant for the other person in one place</li>
-      <li><strong>Appearance:</strong> Settings offers System, Light, and Dark. Light is dark ink on warm paper, which is where the old Sepia went. Try both in daylight</li>
-      <li><strong>The testing card:</strong> Home shows what this build is testing, and ticks each item off as you do it. It lives on this phone only</li>
-    </ul>
+    <h3>Your Day</h3>
+    <p>Turn on the calendar on Home and live with it for a few days. Add an event, including an all-day one.</p>
+    <p class="note">Tell me: is Home the screen you want to open to? Is anything on it in the way?</p>
+  </div>
+
+  <div class="card">
+    <h3>The interruption test</h3>
+    <p>While captioning, take a phone call, switch to AirPods, let the phone lock, and force-quit the app mid-meeting (then check the saved session; the transcript should be complete).</p>
   </div>
 </section>
 
 <section id="updates" aria-labelledby="updates-h">
   <h2 id="updates-h">Latest update</h2>
   <article class="update">
-    <p class="date">September 14, 2026 · Major update</p>
-    <h3>Beta 2.1: a clearer EchoSight, and more to ask of a session</h3>
-    <p>A new look, light and dark, built around one rule: each color means one thing. Notes you add at the moment, during or after a meeting. Lenses you can run several at a time, on the phone or, if you choose, in the cloud, with a badge on every result saying where it ran. A quiz that keeps its answers hidden. A PDF you would hand to someone. Plus everything from the first 2.1 build: evidence links on every lens item, wrap-ups that admit their limits, and Face them in Conversation Mode. If you take classes or sit in long meetings, this one is for you.</p>
+    <p class="date">November 12, 2026 · Release candidate</p>
+    <h3>EchoSight 3.0 Release Candidate: the last build before release</h3>
+    <p>A new look built around the EchoRail, and a new Home that opens to your day. Captions that keep running when you leave the app, in a floating window, on the lock screen and on your Apple Watch, until you decide to end them. The Echo Board for type-and-show moments. Show and Say it as two clear buttons. Create for study guides and quizzes from a session or a whole folder. And a speech engine that no longer mistakes silence, stage noise or a signed scene for a failure.</p>
   </article>
   <p><a href="changelog.html"><strong>See the full changelog</strong></a> for every release and hotfix, what changed, and what to test in each.</p>
 </section>
@@ -344,37 +357,31 @@
 
   <div class="card">
     <h3>Known rough edges</h3>
-    <ul class="features">
-      <li><strong>The Meeting Mode tutorial is behind.</strong> Nothing it says is wrong, but it doesn't yet mention caption speed, the "hearing you" indicator, the audio status chips, lenses, or the Word Bank. The Conversation Mode tour was refreshed in 2.1; the Meeting tour is next. Until then, this page's feature tour is the complete list</li>
-      <li><strong>Who said what can be wrong.</strong> Captions don't label speakers yet, so a wrap-up or lens can occasionally attribute a line to the wrong person, or read a question as a statement. Speaker labels are on the list; until then, check attribution against the transcript</li>
-      <li><strong>Lenses would rather leave something out than make it up.</strong> An item with no supporting transcript lines is dropped, so a study guide or action-item list can come up shorter than you expected. If something obvious is missing, that's a report I want, with the session if you're willing to share it</li>
-      <li><strong>Reply ideas can lose a fast exchange.</strong> At counter speed, suggestions sometimes arrive after the moment has passed, and "this or that?" questions don't always produce the actual choices as buttons. Both are being reworked</li>
-      <li><strong>Distance has a ceiling.</strong> The recent room-tuning update helps, but a phone mic several meters from a quiet speaker is a physics problem. For big rooms, closer placement or an external mic is still the honest answer</li>
-      <li><strong>On-device AI can be picky.</strong> Wrap-ups on everyday topics (health, religion, news) occasionally get declined by the phone's built-in model. You'll always get a clearly labeled basic extract instead of a dead end, but if you see it often, tell me</li>
-      <li><strong>Cloud runs are capped at 20 a day per tester,</strong> and a pack of four lenses is four runs. Each run on a long session costs real money, which EchoSight pays during the beta. The count resets at midnight UTC. <em>How cloud lenses work</em> in Settings explains the rest</li>
-      <li><strong>Quiz layout can drift.</strong> Once in a while the model ignores the question format and the quiz shows as plain question-and-answer text, answers visible. Run it again and it usually comes back right. A screenshot of a drifted one helps</li>
-      <li><strong>Send versus speak is still a chip.</strong> The mode chip under Send stays for this build; separate Show and Say it buttons are next</li>
-      <li><strong>Shake-to-clear</strong> for the composer is queued but not in yet</li>
+    <ul>
+      <li><strong>Lock screen captions arrive in bursts.</strong> iOS decides how often a lock screen display may refresh, especially while the app is in the background. The words are all in the transcript; the lock screen is a glance, not the record</li>
+      <li><strong>Who said what can be wrong.</strong> Captions don't label speakers yet, so a summary or a created study guide can occasionally attribute a line to the wrong person. Check attribution against the transcript</li>
+      <li><strong>Create would rather leave something out than make it up.</strong> An item with no supporting transcript lines is dropped, so a list can come up shorter than you expected</li>
+      <li><strong>Reply ideas can lose a fast exchange.</strong> At counter speed, suggestions sometimes arrive after the moment has passed</li>
+      <li><strong>Distance has a ceiling.</strong> A phone mic several meters from a quiet speaker is a physics problem. For big rooms, closer placement or an external mic is still the honest answer</li>
+      <li><strong>Create is capped at 20 runs a day per tester,</strong> and each item you create is one run. The count resets at midnight UTC</li>
+      <li><strong>Battery:</strong> captioning in the background with the floating window open uses more battery than captioning on screen. I'm measuring it; your numbers help</li>
+      <li><strong>The in-app tour is behind.</strong> It doesn't cover everything new yet; this page is the complete list</li>
     </ul>
   </div>
 
   <div class="card">
     <h3>Being built next</h3>
-    <p class="note">Filed, specced, and in order. No dates promised, because I don't ship guesses.</p>
-    <ul class="features">
-      <li><strong>Floating captions:</strong> keep captioning in a small window over other apps, including while it's tucked to the edge of the screen, so recalling it shows what's being said <em>now</em>, with nothing missed</li>
-      <li><strong>Save &amp; Start New:</strong> end one meeting and start the next without leaving the mode. Back-to-back classes, one tap</li>
-      <li><strong>Silence markers:</strong> long quiet stretches marked in the transcript, so you can find the seams (speaker changes, breaks) when scrolling back. And honestly labeled: "quiet" and "interrupted" will never be confused</li>
-      <li><strong>Multi-select delete:</strong> clear a whole run of old transcripts at once, with a strong confirmation and an undo window</li>
-      <li><strong>Find anything later:</strong> search across all transcripts, folders, session renaming, and bookmarks you star live and jump to afterward</li>
-      <li><strong>Focus marks:</strong> while a lecture is running, flag a term or topic you need explained. The study guide lens then defines it and gives it extra attention</li>
-      <li><strong>Wrap-up layouts:</strong> choose what a shared wrap-up contains: full transcript plus summary, summary plus to-do list, or transcript only</li>
-      <li><strong>Word Bank 2.0:</strong> teach it what a word keeps being misheard <em>as</em>, and let it suggest terms it noticed so the bank builds itself</li>
-      <li><strong>Show and Say it:</strong> two explicit buttons in Conversation Mode instead of a send button plus a mode chip, so what you tap is what happens</li>
-      <li><strong>Speaker labels:</strong> Speaker 1, Speaker 2, in color, once the phone can tell voices apart reliably. Until then, rails mark where a voice probably changed, never who</li>
-      <li><strong>More scenario packs and iPad layouts</strong></li>
+    <p>Filed, specced, and in order. No dates promised, because I don't ship guesses.</p>
+    <ul>
+      <li>An Apple Watch app: raise your wrist to read live captions, start and end Echo Mode from the Watch, and see a full-screen name alert</li>
+      <li>Find anything later: search inside a transcript and across all of them</li>
+      <li>Tasks and Quick Add on Your Day: type "Lab meeting Thursday 2pm" and EchoSight works out whether it's an event or a task</li>
+      <li>Add from other apps: share text from Mail or Messages to EchoSight and it proposes the event with the date filled in</li>
+      <li>Word Bank 2.0: teach it what a word keeps being misheard as, and let it suggest terms it noticed</li>
+      <li>Multi-select delete for old sessions, with a strong confirmation and an undo window</li>
+      <li>Speaker labels, once the phone can tell voices apart reliably</li>
+      <li>iPad layouts</li>
     </ul>
-    <p class="note">Further out (speaker labels, sound captions, translation) lives in the <a href="#wishlist">wish list</a> conversation, and your input there genuinely steers it.</p>
   </div>
 </section>
 
@@ -383,7 +390,7 @@
   <div class="card">
     <p>Bug reports keep the app working. Wishes decide what it becomes. If you've ever thought "I wish it could just…", I want that sentence, however rough.</p>
     <p>Things testers and community members have already asked about, to get you thinking: speaker labels with colors in group conversations, captions for sounds (a knock, an alarm, laughter), live translation between languages, importing your saved phrases from other apps, and an iPad version.</p>
-    <p>One thing I've decided to build, and still want your take on: <strong>optional cloud-powered lenses.</strong> Everything today runs on your phone, and the private, offline core will always stay that way. But deeper summaries and better study guides get much better with more powerful AI in the cloud. It will be strictly opt-in, per session, transcript only (never audio), with a clear view of what gets sent and the ability to delete it. If you'd rather never touch it, you can still share a specific session with me directly and I'll run it for you. Would you use it? Only in some settings? Never? Your answer shapes how it ships.</p>
+    <p>One question I'd especially like your take on: <strong>where should captions follow you next?</strong> The floating window, the lock screen and the Watch are a start. Your car? Your TV? A second screen for the person across from you? Tell me where you lose the conversation today.</p>
     <form action="https://formsubmit.co/frank@griffized.com" method="POST" aria-label="Wish list submission">
       <input type="hidden" name="_subject" value="EchoSight wish list">
       <input type="hidden" name="_next" value="https://griffized.github.io/echosight-site/?sent=1#wishlist">
@@ -421,13 +428,13 @@
   <h2 id="privacy-h">Privacy</h2>
   <div class="card">
     <p class="promise">Private by default. Nothing leaves your device unless you choose it, one session at a time.</p>
-    <p>EchoSight's captioning, speech, wrap-ups, and lenses run entirely on your iPhone. No account is needed, no network connection is required, and the app works in airplane mode. Your transcripts are stored only on your phone, you decide what to keep, and export happens only when you choose it.</p>
+    <p>EchoSight's captioning, speech, session summaries, Recap, reply ideas and the Echo Board run entirely on your iPhone. No account is needed, no network connection is required, and the app works in airplane mode. EchoSight never records audio. Your transcripts are stored only on your phone, you decide what to keep, and export happens only when you choose it. The calendar on Your Day reads the calendars already on your iPhone and sends nothing anywhere.</p>
     <p>EchoSight includes offline and local-only operation designed to support privacy-sensitive use. Whether use is appropriate in any specific setting, under HIPAA, FERPA, workplace, school, or clinical policies, remains the responsibility of users and their institutions.</p>
-    <h3>Cloud lenses, plainly</h3>
-    <p><strong>Off by default.</strong> Cloud lenses do nothing until you turn them on in Settings, and even then nothing is sent until you choose Cloud for a specific session and answer a consent sheet for it.</p>
-    <p><strong>What is sent:</strong> the transcript text of that one session, plus any notes you added to it. Never audio; EchoSight never records audio, so there is none to send. <strong>Where it goes:</strong> to EchoSight's own server, which checks that you are a signed-in tester (Sign in with Apple, which shares nothing but a random identifier), passes the text to a more capable language model, returns the result, and keeps no copy. The model provider is bound by terms that forbid training on your data. Providers are referred to by letter during the beta so results can be compared fairly.</p>
-    <p><strong>What never goes:</strong> sessions in Compliance Mode, sessions that mention medical care, and sessions you chose not to save. Every cloud result carries a Cloud badge in the app and in the PDF, so you always know which parts of a record were made where.</p>
-    <p><strong>Limits and cost:</strong> reading a three-hour transcript is tens of thousands of words for the model, and each run costs EchoSight real money. During the beta EchoSight pays, and each tester gets 20 cloud runs a day (a pack of four lenses is four runs). On-phone lenses will stay free after the beta; cloud lenses are expected to become part of a paid Enhanced plan with a monthly allowance. Nothing about that is final, and testers will hear first.</p>
+    <h3>Create, plainly</h3>
+    <p><strong>Nothing is sent until you tap.</strong> Create is on for every tester, and you can turn it off in Settings. Even when it's on, nothing leaves the phone until you pick what to create for a specific session or folder and tap Create.</p>
+    <p><strong>What is sent:</strong> the transcript text of that session (or the sessions in that folder), plus any notes you added. Never audio; there is none to send. <strong>Where it goes:</strong> to EchoSight's own server, which checks that you are a signed-in tester (Sign in with Apple, which shares nothing but a random identifier), passes the text to a more capable language model, returns the result, and keeps no copy. The model provider is bound by terms that forbid training on your data.</p>
+    <p><strong>What never goes:</strong> sessions in Compliance Mode, sessions that mention medical care, and sessions you chose not to save. Everything made in the cloud is labeled as such in the app and in the PDF.</p>
+    <p><strong>Limits:</strong> reading a long transcript is tens of thousands of words for the model, and each run costs EchoSight real money, which EchoSight pays during the beta. Each tester gets 20 runs a day.</p>
     <p><strong>Deletion:</strong> the server stores nothing, so there is nothing on it to delete. Results are saved only on your phone, with the session, and go when you delete the session.</p>
     <p class="note">Questions about privacy, or anything else: <a href="mailto:frank@griffized.com">frank@griffized.com</a></p>
   </div>
